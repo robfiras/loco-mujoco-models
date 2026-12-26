@@ -25,3 +25,4 @@ This repository bundles several third‑party robot models. Many subdirectories 
 - `loco_mujoco_models/apptronik_apollo`: **Apollo** humanoid model from the **MuJoCo Menagerie**, originally provided by **Apptronik** under the Apache‑2.0 license.
 - `loco_mujoco_models/toddlerbot`: **ToddlerBot** open‑source humanoid model from the **ToddlerBot** project (`hshi74/toddlerbot`, MIT license).
 - `loco_mujoco_models/fourier_gr1t2`: **Fourier GR1T2** humanoid model from **Fourier Intelligence** GR‑series MuJoCo resources (e.g. `FFTAI/Wiki-GRx-Mujoco`, MIT license).
+- `loco_mujoco_models/pndbotics_adam_lite`: **Adam Lite** humanoid model from the **MuJoCo Menagerie**, originally provided by **PNDbotics** under an MIT license. Armature and damping of the arm joints are from the Adam SP description in `pndbotics/pnd_rl_mjlab` (Apache‑2.0).
